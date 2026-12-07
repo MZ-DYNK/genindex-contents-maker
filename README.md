@@ -72,7 +72,12 @@ ZIP을 풀면 글마다 `index.md`와 `images/`가 같은 폴더에 있어 Markd
 
 ## GENINDEX
 
-GENINDEX는 AI가 기업 공식 웹사이트를 얼마나 잘 읽을 수 있는지 점검하고, 생성형 AI 검색 최적화(GEO) 리더보드와 평가 기준을 공개합니다.
+<a href="https://genindex.kr/">
+  <picture>
+    <source media="(max-width: 600px)" srcset=".github/assets/genindex-intro-mobile.webp">
+    <img src=".github/assets/genindex-intro.webp" width="100%" alt="GENINDEX. AI는 우리 웹사이트를 얼마나 잘 읽을까요? 기업 공식 웹사이트의 AI 대응 수준을 점수와 등급으로 공개합니다.">
+  </picture>
+</a>
 
 [genindex.kr 방문하기 ↗](https://genindex.kr/) · [GEO 리더보드](https://genindex.kr/benchmarks/genai-index-leaderboard) · [평가 기준](https://genindex.kr/benchmarks/methodology)
 
