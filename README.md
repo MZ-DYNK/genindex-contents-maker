@@ -1,16 +1,16 @@
 <h1 align="center">
-  <a href="https://genindex.kr/"><img src="https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/.github/assets/blog-maker.webp" alt="GENINDEX Blog Maker" width="100%"></a>
+  <a href="https://genindex.kr/"><img src="https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/.github/assets/contents-maker.webp" alt="GENINDEX Contents Maker" width="100%"></a>
 </h1>
 
 <p align="center">
-  <strong>내 사이트를 위한 블로그 원고와 이미지</strong><br>
+  <strong>내 사이트를 위한 콘텐츠 원고와 이미지</strong><br>
   웹사이트 주소와 원하는 편수를 알려주세요. Codex가 독자의 검색 질문을 조사하고 원고와 이미지를 Markdown으로 묶어 드립니다.
 </p>
 
 <p align="center">
   <a href="#codex에서-시작하기"><strong>빠른 시작</strong></a> ·
   <a href="#썸네일-미리보기">썸네일</a> ·
-  <a href="https://www.npmjs.com/package/genindex-blog-maker/v/1.0.1">npm v1.0.1</a> ·
+  <a href="https://www.npmjs.com/package/genindex-contents-maker/v/1.0.1">npm v1.0.1</a> ·
   <a href="https://genindex.kr/">genindex.kr ↗</a>
 </p>
 
@@ -23,13 +23,13 @@
 ```text
 https://github.com/MZ-DYNK/genindex-contents-maker 에 있는 스킬을 이 프로젝트에 설치해 주세요.
 저장소 루트의 SKILL.md와 references, assets, scripts 폴더를
-.agents/skills/genindex-blog-maker/ 아래에 복사해 주세요.
+.agents/skills/genindex-contents-maker/ 아래에 복사해 주세요.
 ```
 
 **2. 첫 원고 요청하기**
 
 ```text
-$genindex-blog-maker https://example.org 기준으로 블로그 글 4편을 만들어 주세요.
+$genindex-contents-maker https://example.org 기준으로 콘텐츠 4편을 만들어 주세요.
 처음 구매를 고민하는 독자가 자주 묻는 질문을 골라 주세요.
 ```
 
@@ -41,9 +41,9 @@ $genindex-blog-maker https://example.org 기준으로 블로그 글 4편을 만�
 프로젝트 루트에서 실행하세요. 마지막 명령은 설치 폴더를 새로 만들었을 때 압축을 풉니다.
 
 ```sh
-npm pack genindex-blog-maker@1.0.1
+npm pack genindex-contents-maker@1.0.1
 mkdir -p .agents/skills
-mkdir .agents/skills/genindex-blog-maker && tar -xzf genindex-blog-maker-1.0.1.tgz -C .agents/skills/genindex-blog-maker --strip-components=1
+mkdir .agents/skills/genindex-contents-maker && tar -xzf genindex-contents-maker-1.0.1.tgz -C .agents/skills/genindex-contents-maker --strip-components=1
 ```
 
 </details>
@@ -91,7 +91,7 @@ ZIP을 풀면 글마다 `index.md`와 `images/`가 같은 폴더에 있어 Markd
   <a href="https://www.star-history.com/?repos=MZ-DYNK%2Fgenindex-contents-maker&amp;type=date&amp;legend=top-left">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left&amp;theme=dark">
-      <img src="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left" alt="GENINDEX Blog Maker의 날짜별 GitHub 스타 수 추이" width="720">
+      <img src="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left" alt="GENINDEX Contents Maker의 날짜별 GitHub 스타 수 추이" width="720">
     </picture>
   </a>
 </p>

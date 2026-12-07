@@ -1,10 +1,10 @@
 {
-  "name": "genindex-blog-maker",
+  "name": "genindex-contents-maker",
   "version": "1.0.1",
-  "description": "웹사이트와 원하는 편수로 검색 수요를 조사하고, 사례·검증 기준·이미지가 담긴 블로그 원고를 Markdown으로 제작하는 Codex 스킬",
+  "description": "웹사이트와 원하는 편수로 검색 수요를 조사하고, 사례·검증 기준·이미지가 담긴 콘텐츠 원고를 Markdown으로 제작하는 Codex 스킬",
   "files": [
     "SKILL.md",
-    ".github/assets/blog-maker.webp",
+    ".github/assets/contents-maker.webp",
     ".github/assets/genindex-intro.webp",
     ".github/assets/genindex-intro-mobile.webp",
     "references/batch.md",
