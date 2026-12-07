@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://genindex.kr/"><img src=".github/assets/blog-maker.webp" alt="GENINDEX Blog Maker" width="100%"></a>
+  <a href="https://genindex.kr/"><img src="https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/.github/assets/blog-maker.webp" alt="GENINDEX Blog Maker" width="100%"></a>
 </h1>
 
 <p align="center">
@@ -10,7 +10,7 @@
 <p align="center">
   <a href="#codex에서-시작하기"><strong>빠른 시작</strong></a> ·
   <a href="#썸네일-미리보기">썸네일</a> ·
-  <a href="https://www.npmjs.com/package/genindex-blog-maker/v/1.0.0">npm v1.0.0</a> ·
+  <a href="https://www.npmjs.com/package/genindex-blog-maker/v/1.0.1">npm v1.0.1</a> ·
   <a href="https://genindex.kr/">genindex.kr ↗</a>
 </p>
 
@@ -41,9 +41,9 @@ $genindex-blog-maker https://example.org 기준으로 블로그 글 4편을 만�
 프로젝트 루트에서 실행하세요. 마지막 명령은 설치 폴더를 새로 만들었을 때 압축을 풉니다.
 
 ```sh
-npm pack genindex-blog-maker@1.0.0
+npm pack genindex-blog-maker@1.0.1
 mkdir -p .agents/skills
-mkdir .agents/skills/genindex-blog-maker && tar -xzf genindex-blog-maker-1.0.0.tgz -C .agents/skills/genindex-blog-maker --strip-components=1
+mkdir .agents/skills/genindex-blog-maker && tar -xzf genindex-blog-maker-1.0.1.tgz -C .agents/skills/genindex-blog-maker --strip-components=1
 ```
 
 </details>
@@ -54,7 +54,7 @@ mkdir .agents/skills/genindex-blog-maker && tar -xzf genindex-blog-maker-1.0.0.t
 
 | A · 중앙 3D | B · 제목 중심 | C · 2D 일러스트 |
 | :---: | :---: | :---: |
-| ![밝은 배경 중앙에 놓인 입체 지갑과 카드](assets/cover-object-3d.webp) | ![왼쪽의 한글 제목과 오른쪽의 결제 소품](assets/cover-editorial-title.webp) | ![평면 조명 아래 카드와 영수증을 겹친 일러스트](assets/cover-spotlight-2d.webp) |
+| ![밝은 배경 중앙에 놓인 입체 지갑과 카드](https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/assets/cover-object-3d.webp) | ![왼쪽의 한글 제목과 오른쪽의 결제 소품](https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/assets/cover-editorial-title.webp) | ![평면 조명 아래 카드와 영수증을 겹친 일러스트](https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/assets/cover-spotlight-2d.webp) |
 | 주제를 한눈에 보여 주는 입체 오브젝트 | 제목이 먼저 읽히는 가이드·체크리스트 | 상황을 도형과 빛으로 표현하는 평면 일러스트 |
 
 
@@ -67,15 +67,15 @@ mkdir .agents/skills/genindex-blog-maker && tar -xzf genindex-blog-maker-1.0.0.t
 ZIP을 풀면 글마다 `index.md`와 `images/`가 같은 폴더에 있어 Markdown에서 이미지를 볼 수 있습니다. **배포 채널 연결과 게시 작업은 사용자가 진행합니다.**
 
 > [!NOTE]
-> **Codex 외의 환경에서 사용한다면** [스킬 지침](SKILL.md)을 에이전트에 제공하고 웹 접근과 이미지 생성 기능을 확인하세요. 이미지 생성 도구가 없는 환경에서는 썸네일과 본문 사진을 만들기 위해 별도 이미지 생성 API가 필요할 수 있습니다. 연결 전에는 원고와 이미지 제작 지시문을 먼저 받을 수 있습니다. [OpenAI 이미지 생성 API 안내](https://developers.openai.com/api/docs/guides/image-generation)
+> **Codex 외의 환경에서 사용한다면** [스킬 지침](https://github.com/MZ-DYNK/genindex-contents-maker/blob/main/SKILL.md)을 에이전트에 제공하고 웹 접근과 이미지 생성 기능을 확인하세요. 이미지 생성 도구가 없는 환경에서는 썸네일과 본문 사진을 만들기 위해 별도 이미지 생성 API가 필요할 수 있습니다. 연결 전에는 원고와 이미지 제작 지시문을 먼저 받을 수 있습니다. [OpenAI 이미지 생성 API 안내](https://developers.openai.com/api/docs/guides/image-generation)
 
 
 ## GENINDEX
 
 <a href="https://genindex.kr/">
   <picture>
-    <source media="(max-width: 600px)" srcset=".github/assets/genindex-intro-mobile.webp">
-    <img src=".github/assets/genindex-intro.webp" width="100%" alt="GENINDEX. AI는 우리 웹사이트를 얼마나 잘 읽을까요? 기업 공식 웹사이트의 AI 대응 수준을 점수와 등급으로 공개합니다. GENINDEX에서 지금 확인하기.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/.github/assets/genindex-intro-mobile.webp">
+    <img src="https://raw.githubusercontent.com/MZ-DYNK/genindex-contents-maker/main/.github/assets/genindex-intro.webp" width="100%" alt="GENINDEX. AI는 우리 웹사이트를 얼마나 잘 읽을까요? 기업 공식 웹사이트의 AI 대응 수준을 점수와 등급으로 공개합니다. GENINDEX에서 지금 확인하기.">
   </picture>
 </a>
 
