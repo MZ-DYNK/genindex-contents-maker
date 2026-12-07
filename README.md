@@ -1,22 +1,44 @@
-# genindex-blog-maker
+<h1 align="center">
+  <a href="https://genindex.kr/"><img src=".github/assets/blog-maker.webp" alt="GENINDEX Blog Maker" width="100%"></a>
+</h1>
 
-웹사이트 주소와 원하는 글 수를 주면 사이트의 독자가 검색하는 질문을 조사하고, 질문마다 블로그 원고 한 편을 만듭니다. 각 글은 출처, 실무 사례, 결과를 확인하는 기준, 썸네일과 본문 사진을 갖춘 Markdown 파일로 전달합니다.
+<p align="center">
+  <strong>웹사이트 주소와 원하는 편수로, 이미지까지 갖춘 블로그 원고를 만드세요.</strong><br>
+  독자가 검색하는 질문을 찾아 글로 풀고, 썸네일과 본문 사진을 Markdown 원고와 함께 전달하는 Codex 스킬입니다.
+</p>
 
-**Codex 사용을 권장합니다.** 웹 검색과 이미지 생성 도구를 사용할 수 있는 Codex 환경에서는 주제 조사부터 이미지가 포함된 ZIP 제작까지 같은 대화에서 진행할 수 있습니다.
+<p align="center">
+  <a href="#codex에서-시작하기"><strong>빠른 시작</strong></a> ·
+  <a href="#썸네일-미리보기">썸네일 미리보기</a> ·
+  <a href="https://www.npmjs.com/package/genindex-blog-maker/v/1.0.0">npm v1.0.0</a> ·
+  <a href="https://genindex.kr/">genindex.kr ↗</a>
+</p>
 
 ## Codex에서 시작하기
 
-글을 저장할 프로젝트를 Codex에서 열고 다음 문장을 보내세요.
+**웹 검색과 이미지 생성을 함께 쓸 수 있는 Codex 환경을 권장합니다.** 글을 저장할 프로젝트를 열고 아래 두 요청을 차례로 보내세요.
 
-> https://github.com/MZ-DYNK/genindex-contents-maker 에 있는 스킬을 이 프로젝트에 설치해 주세요. 저장소 루트의 SKILL.md와 references, assets, scripts 폴더를 .agents/skills/genindex-blog-maker/ 아래에 복사해 주세요.
+**1. 프로젝트에 스킬 설치하기**
 
-설치한 뒤 아래 예시에서 주소와 편수만 바꿔 요청하세요. 독자, 언어, 브랜드 색상은 원할 때 함께 지정할 수 있습니다. [Codex 스킬 사용 안내](https://developers.openai.com/codex/skills/)
+```text
+https://github.com/MZ-DYNK/genindex-contents-maker 에 있는 스킬을 이 프로젝트에 설치해 주세요.
+저장소 루트의 SKILL.md와 references, assets, scripts 폴더를
+.agents/skills/genindex-blog-maker/ 아래에 복사해 주세요.
+```
 
-> $genindex-blog-maker https://example.org 기준으로 블로그 글 4편을 만들어 주세요. 처음 구매를 고민하는 독자가 자주 묻는 질문을 골라 주세요.
+**2. 첫 원고 요청하기**
 
-### npm으로 설치하기
+```text
+$genindex-blog-maker https://example.org 기준으로 블로그 글 4편을 만들어 주세요.
+처음 구매를 고민하는 독자가 자주 묻는 질문을 골라 주세요.
+```
 
-터미널을 선호한다면 프로젝트 루트에서 아래 명령을 실행하세요. 마지막 줄은 새 설치 폴더를 만들었을 때만 압축을 풉니다.
+주소와 편수는 내 사이트에 맞게 바꾸세요. 독자층, 언어, 브랜드 색상이 정해져 있다면 함께 알려주세요. [Codex 스킬 사용 안내](https://developers.openai.com/codex/skills/)
+
+<details>
+<summary><strong>터미널에서 npm으로 설치하기</strong></summary>
+
+프로젝트 루트에서 실행하세요. 마지막 명령은 설치 폴더를 새로 만들었을 때 압축을 풉니다.
 
 ```sh
 npm pack genindex-blog-maker@1.0.0
@@ -24,18 +46,30 @@ mkdir -p .agents/skills
 mkdir .agents/skills/genindex-blog-maker && tar -xzf genindex-blog-maker-1.0.0.tgz -C .agents/skills/genindex-blog-maker --strip-components=1
 ```
 
-## 어떤 콘텐츠를 받나요?
+</details>
 
-- **주제와 제목**은 사이트의 기존 글, Google Trends의 상대 관심도, 관련 검색 질문을 보고 고릅니다. 한국 시장에서는 네이버 데이터랩도 활용할 수 있습니다. 연도가 독자의 판단에 영향을 줄 때는 제목과 본문에 연도·적용일·근거를 함께 적습니다.
-- **한국어 원고**는 편당 약 3,000자를 기본으로 합니다. 도입에서 독자의 질문에 답하고, 각 글에 실무 사례와 확인 절차를 담습니다. 수치나 제도를 설명하는 문장 가까이에 원출처를 연결합니다.
-- **이미지**는 편마다 브랜드 색상을 반영한 썸네일과 사례를 보여 주는 스톡 사진풍 본문 이미지 1장을 기본으로 합니다. 생성한 사진은 캡션에 표시합니다.
+## 썸네일 미리보기
 
-| A · 중앙 3D 오브젝트 | B · 제목 중심 에디토리얼 | C · 2D 스포트라이트 |
-| --- | --- | --- |
-| ![밝은 배경에 지갑과 카드를 배치한 입체 썸네일](assets/cover-object-3d.webp) | ![한글 제목과 결제 소품을 나란히 놓은 썸네일](assets/cover-editorial-title.webp) | ![평면 조명 아래 카드와 영수증을 겹친 일러스트](assets/cover-spotlight-2d.webp) |
+같은 ‘구독 결제’ 주제를 세 가지 스타일로 표현한 예시입니다. 마음에 드는 구성을 고르면, 글마다 소재를 바꾸고 사이트의 브랜드 색상을 반영합니다.
 
-결과 ZIP에는 글별로 `index.md`와 `images/` 폴더가 들어갑니다. 함께 압축을 풀면 Markdown에서 이미지를 볼 수 있습니다. **배포 채널 연결과 게시 작업은 사용자가 진행합니다.**
+| A · 중앙 3D | B · 제목 중심 | C · 2D 일러스트 |
+| :---: | :---: | :---: |
+| ![밝은 배경 중앙에 놓인 입체 지갑과 카드](assets/cover-object-3d.webp) | ![왼쪽의 한글 제목과 오른쪽의 결제 소품](assets/cover-editorial-title.webp) | ![평면 조명 아래 카드와 영수증을 겹친 일러스트](assets/cover-spotlight-2d.webp) |
+| 주제를 한눈에 보여 주는 입체 오브젝트 | 제목이 먼저 읽히는 가이드·체크리스트 | 상황을 도형과 빛으로 표현하는 평면 일러스트 |
 
-## Codex 외의 환경에서 사용하기
+## 원고 한 편에 담기는 것
 
-다른 AI 에이전트에서도 [스킬 지침](SKILL.md)을 읽어 작업할 수 있습니다. 검색 수요를 조사하려면 웹 접근이 필요합니다. **이미지 생성 도구가 없는 환경에서는 썸네일과 본문 사진을 만들기 위해 별도의 이미지 생성 API를 연결해야 할 수 있습니다.** 예를 들어 OpenAI Image API를 사용할 수 있으며, 인증과 이용 요금은 선택한 서비스의 조건을 따릅니다. 이미지 도구를 연결하기 전에는 원고와 글별 이미지 제작 지시문을 먼저 받을 수 있습니다. [OpenAI 이미지 생성 API 안내](https://developers.openai.com/api/docs/guides/image-generation)
+- **주제와 제목** — 사이트의 기존 글과 독자의 질문을 먼저 살핀 뒤, Google Trends의 상대 관심도와 관련 검색어를 참고합니다. 한국 시장은 네이버 데이터랩도 활용합니다. 연도가 판단에 영향을 주는 주제에는 적용 시점과 근거를 함께 적습니다.
+- **근거와 실무 사례** — 한국어 원고는 약 3,000자가 기본입니다. 첫 문단에서 질문에 답하고, 독자가 따라 할 사례와 결과를 확인할 기준을 담습니다. 수치나 제도를 설명하는 문장 가까이에 원출처를 연결합니다.
+- **썸네일과 본문 사진** — 선택한 스타일의 썸네일 한 장과, 사례의 작업 장면을 보여 주는 스톡 사진풍 본문 이미지 한 장을 기본으로 제공합니다. 생성한 사진은 캡션에 표시합니다.
+
+ZIP을 풀면 글마다 `index.md`와 `images/`가 같은 폴더에 있어 Markdown에서 이미지를 볼 수 있습니다. **배포 채널 연결과 게시 작업은 사용자가 진행합니다.**
+
+> [!NOTE]
+> **Codex 외의 환경에서 사용한다면** [스킬 지침](SKILL.md)을 에이전트에 제공하고 웹 접근과 이미지 생성 기능을 확인하세요. 이미지 생성 도구가 없는 환경에서는 썸네일과 본문 사진을 만들기 위해 별도 이미지 생성 API가 필요할 수 있습니다. 연결 전에는 원고와 이미지 제작 지시문을 먼저 받을 수 있습니다. [OpenAI 이미지 생성 API 안내](https://developers.openai.com/api/docs/guides/image-generation)
+
+## GENINDEX
+
+GENINDEX는 AI가 기업 공식 웹사이트를 얼마나 잘 읽을 수 있는지 점검하고, 생성형 AI 검색 최적화(GEO) 리더보드와 평가 기준을 공개합니다.
+
+[genindex.kr 방문하기 ↗](https://genindex.kr/) · [GEO 리더보드](https://genindex.kr/benchmarks/genai-index-leaderboard) · [평가 기준](https://genindex.kr/benchmarks/methodology)
