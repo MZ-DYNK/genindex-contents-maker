@@ -75,3 +75,16 @@ ZIP을 풀면 글마다 `index.md`와 `images/`가 같은 폴더에 있어 Markd
 GENINDEX는 AI가 기업 공식 웹사이트를 얼마나 잘 읽을 수 있는지 점검하고, 생성형 AI 검색 최적화(GEO) 리더보드와 평가 기준을 공개합니다.
 
 [genindex.kr 방문하기 ↗](https://genindex.kr/) · [GEO 리더보드](https://genindex.kr/benchmarks/genai-index-leaderboard) · [평가 기준](https://genindex.kr/benchmarks/methodology)
+
+## GitHub 스타
+
+이 스킬이 도움이 됐다면 저장소 오른쪽 위의 **Star**를 눌러 주세요.
+
+[![GitHub 스타 수와 저장소 바로가기](https://img.shields.io/github/stars/MZ-DYNK/genindex-contents-maker?style=social)](https://github.com/MZ-DYNK/genindex-contents-maker)
+
+<a href="https://www.star-history.com/?repos=MZ-DYNK%2Fgenindex-contents-maker&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left&amp;theme=dark">
+    <img src="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left" alt="GENINDEX Blog Maker의 날짜별 GitHub 스타 수 추이" width="720">
+  </picture>
+</a>
