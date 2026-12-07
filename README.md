@@ -3,13 +3,13 @@
 </h1>
 
 <p align="center">
-  <strong>웹사이트 주소와 원하는 편수로, 이미지까지 갖춘 블로그 원고를 만드세요.</strong><br>
-  독자가 검색하는 질문을 찾아 글로 풀고, 썸네일과 본문 사진을 Markdown 원고와 함께 전달하는 Codex 스킬입니다.
+  <strong>내 사이트를 위한 블로그 원고와 이미지</strong><br>
+  웹사이트 주소와 원하는 편수를 알려주세요. Codex가 독자의 검색 질문을 조사하고 원고와 이미지를 Markdown으로 묶어 드립니다.
 </p>
 
 <p align="center">
   <a href="#codex에서-시작하기"><strong>빠른 시작</strong></a> ·
-  <a href="#썸네일-미리보기">썸네일 미리보기</a> ·
+  <a href="#썸네일-미리보기">썸네일</a> ·
   <a href="https://www.npmjs.com/package/genindex-blog-maker/v/1.0.0">npm v1.0.0</a> ·
   <a href="https://genindex.kr/">genindex.kr ↗</a>
 </p>
