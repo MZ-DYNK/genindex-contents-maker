@@ -75,21 +75,23 @@ ZIP을 풀면 글마다 `index.md`와 `images/`가 같은 폴더에 있어 Markd
 <a href="https://genindex.kr/">
   <picture>
     <source media="(max-width: 600px)" srcset=".github/assets/genindex-intro-mobile.webp">
-    <img src=".github/assets/genindex-intro.webp" width="100%" alt="GENINDEX. AI는 우리 웹사이트를 얼마나 잘 읽을까요? 기업 공식 웹사이트의 AI 대응 수준을 점수와 등급으로 공개합니다.">
+    <img src=".github/assets/genindex-intro.webp" width="100%" alt="GENINDEX. AI는 우리 웹사이트를 얼마나 잘 읽을까요? 기업 공식 웹사이트의 AI 대응 수준을 점수와 등급으로 공개합니다. GENINDEX에서 지금 확인하기.">
   </picture>
 </a>
 
-[genindex.kr 방문하기 ↗](https://genindex.kr/) · [GEO 리더보드](https://genindex.kr/benchmarks/genai-index-leaderboard) · [평가 기준](https://genindex.kr/benchmarks/methodology)
+---
 
-## GitHub 스타
+<p align="center">이 스킬이 도움이 됐다면 저장소 오른쪽 위의 <strong>Star</strong>를 눌러 주세요.</p>
 
-이 스킬이 도움이 됐다면 저장소 오른쪽 위의 **Star**를 눌러 주세요.
+<p align="center">
+  <a name="github-스타" href="https://github.com/MZ-DYNK/genindex-contents-maker"><img src="https://img.shields.io/github/stars/MZ-DYNK/genindex-contents-maker?style=social" alt="GitHub 스타 수와 저장소 바로가기"></a>
+</p>
 
-[![GitHub 스타 수와 저장소 바로가기](https://img.shields.io/github/stars/MZ-DYNK/genindex-contents-maker?style=social)](https://github.com/MZ-DYNK/genindex-contents-maker)
-
-<a href="https://www.star-history.com/?repos=MZ-DYNK%2Fgenindex-contents-maker&amp;type=date&amp;legend=top-left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left&amp;theme=dark">
-    <img src="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left" alt="GENINDEX Blog Maker의 날짜별 GitHub 스타 수 추이" width="720">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://www.star-history.com/?repos=MZ-DYNK%2Fgenindex-contents-maker&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/chart?repos=MZ-DYNK/genindex-contents-maker&amp;type=date&amp;legend=top-left" alt="GENINDEX Blog Maker의 날짜별 GitHub 스타 수 추이" width="720">
+    </picture>
+  </a>
+</p>
