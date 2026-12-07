@@ -1,0 +1,24 @@
+{
+  "name": "genindex-blog-maker",
+  "version": "1.0.0",
+  "description": "웹사이트와 원하는 편수로 검색 수요를 조사하고, 사례·검증 기준·이미지가 담긴 블로그 원고를 Markdown으로 제작하는 Codex 스킬",
+  "files": [
+    "SKILL.md",
+    "references/batch.md",
+    "references/cover.md",
+    "references/delivery.md",
+    "references/demand.md",
+    "references/editorial-gate.md",
+    "references/seo.md",
+    "references/writing.md",
+    "assets/cover-editorial-title.webp",
+    "assets/cover-object-3d.webp",
+    "assets/cover-spotlight-2d.webp",
+    "scripts/check-review.mjs",
+    "scripts/check-review.test.mjs"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
