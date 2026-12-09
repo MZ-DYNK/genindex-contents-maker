@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <strong>내 사이트를 위한 콘텐츠 원고와 이미지</strong><br>
+  <strong>내 사이트를 위한 콘텐츠 원고와 이미지 자동화 Skill</strong><br>
   웹사이트 주소와 원하는 편수를 알려주세요. Codex가 독자의 검색 질문을 조사하고 원고와 이미지를 Markdown으로 묶어 드립니다.
 </p>
 
